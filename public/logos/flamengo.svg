@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
+  <path d="M60 6c28 0 50 7 50 7v55c0 35-24 55-50 68-26-13-50-33-50-68V13s22-7 50-7z" fill="#111827"/>
+  <rect x="20" y="45" width="80" height="50" rx="8" fill="#b91c1c"/>
+  <rect x="20" y="60" width="80" height="8" fill="#111827"/>
+  <rect x="20" y="76" width="80" height="8" fill="#111827"/>
+  <text x="60" y="73" text-anchor="middle" font-family="Arial" font-size="16" fill="#f9fafb" font-weight="700">CRF</text>
+</svg>
