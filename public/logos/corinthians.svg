@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
+  <path d="M60 6c28 0 50 7 50 7v55c0 35-24 55-50 68-26-13-50-33-50-68V13s22-7 50-7z" fill="#e5e7eb"/>
+  <circle cx="60" cy="65" r="34" fill="#111827"/>
+  <circle cx="60" cy="65" r="28" fill="#f9fafb"/>
+  <text x="60" y="72" text-anchor="middle" font-family="Arial" font-size="16" fill="#111827" font-weight="700">SCCP</text>
+</svg>

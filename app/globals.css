@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-ink-900 antialiased;
+}
+
+body.dark {
+  @apply bg-ink-950 text-white;
+}
+
+a {
+  @apply text-accent-600 hover:text-accent-700 transition-colors;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.4);
+  border-radius: 999px;
+}
+
+.app-shell {
+  @apply min-h-screen bg-gradient-to-b from-white via-white to-ink-100;
+}
+
+body.dark .app-shell {
+  @apply bg-gradient-to-b from-ink-950 via-ink-950 to-ink-900;
+}
+
+.section-spacing {
+  @apply px-6 py-12 lg:px-16;
+}
+
+.card-grid {
+  @apply grid gap-6 lg:grid-cols-3;
+}
+
+.card-surface {
+  @apply rounded-3xl border border-ink-200/70 bg-white/80 p-6 shadow-lift backdrop-blur;
+}
+
+body.dark .card-surface {
+  @apply border-ink-800 bg-ink-900/70 shadow-soft;
+}
+
+.tag {
+  @apply inline-flex items-center rounded-full border border-ink-200/70 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-ink-600;
+}
+
+body.dark .tag {
+  @apply border-ink-700 text-ink-200;
+}
+
+.fade-in {
+  animation: fade-in 0.6s ease;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
